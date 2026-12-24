@@ -27,7 +27,7 @@ Delhi NCR, India · about 9.5 years in B2B marketing automation across Salesforc
 
 - Salesforce Certified Marketing Cloud Engagement Administrator
 - Salesforce Certified Agentforce Specialist
-- Trailhead Five Star Ranger
+- Trailhead All Star Ranger (1,700+ badges, 10 superbadges) and Agentblazer Legend 2026
 - CloudFiles Implementation Specialist
 
 ## Find me
