@@ -8,6 +8,7 @@ Delhi NCR, India · about 9.5 years in B2B marketing automation across Salesforc
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [Cadence Lab](https://github.com/prashantkumar0075-hub/cadence-lab) | An LLM send-planning agent for marketing journeys that stops three journeys from emailing the same person on the same day, traced end to end with Sentry Agent Monitoring. | Python, Ollama (qwen2.5:7b), Sentry |
 | [Green Room](https://github.com/prashantkumar0075-hub/green-room) | A three-minute pre-talk warm-up that paces your breathing to your own live rhythm and times how fast your pulse settles after you speak. | Electron, Presage SmartSpectra SDK |
 | [Handoff Ledger](https://github.com/prashantkumar0075-hub/handoff-ledger) | A shift-change check for marketing ops that catches coverage gaps before the outgoing lead logs off, with a four-eyes approval gate and a sealed SHA-256 record. | OpenClaw Lobster, Python, Node |
 | [Journey Loom](https://github.com/prashantkumar0075-hub/journey-loom) | Three lifecycle campaigns, one shared AI decision record, and a consent check before any plan can change a customer's journey. | Python, Meko WorkbenchLM, Playwright |
