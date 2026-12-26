@@ -30,6 +30,17 @@ Delhi NCR, India · about 9.5 years in B2B marketing automation across Salesforc
 - Trailhead All Star Ranger (1,700+ badges, 10 superbadges) and Agentblazer Legend 2026
 - CloudFiles Implementation Specialist
 
+## Trailhead achievements
+
+<!--TH_Stats:start-->
+<a href="https://www.salesforce.com/trailblazer/prashantkumar0075">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./images/TScard-dark.png">
+    <img alt="Prashant Kumar's Trailhead achievements" src="./images/TScard-light.png">
+  </picture>
+</a>
+<!--TH_Stats:end-->
+
 ## Find me
 
 - [Trailblazer profile](https://www.salesforce.com/trailblazer/prashantkumar0075)
